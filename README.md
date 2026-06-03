@@ -108,19 +108,6 @@ Example:
 ```http
 GET /api/search?q=Kesariya
 ```
-
-## 📸 Screenshots
-
-Add screenshots of your application here.
-
-### Home Page
-
-![Home Page](screenshots/home.png)
-
-### Search Results
-
-![Search Results](screenshots/search.png)
-
 ## 🎯 Future Enhancements
 
 * User Authentication
